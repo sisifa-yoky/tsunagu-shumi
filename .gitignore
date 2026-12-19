@@ -1,0 +1,6 @@
+/db_config.php
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
